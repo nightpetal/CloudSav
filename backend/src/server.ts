@@ -1,9 +1,14 @@
 import "dotenv/config";
 import express from "express";
 import { connectDB } from "./config/db";
-import User from "./db/schema/users.schema";
+import userRoutes from "./modules/users/user.routes";
+import authRoutes from "./modules/auth/auth.routes";
 
 const app = express();
+
+app.use(express.json());
+app.use("/api/users", userRoutes);
+app.use("/api/auth", authRoutes);
 
 const startServer = async () => {
   try {
@@ -18,5 +23,3 @@ const startServer = async () => {
 };
 
 startServer();
-
-// User.create({ email: "admin@gmail.com", passwordHash: "gvhbnjmk" });
