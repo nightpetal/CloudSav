@@ -1,0 +1,169 @@
+<mxfile host="Electron">
+  <diagram id="uc" name="Use cases">
+    <mxGraphModel dx="1695" dy="976" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;verticalAlign=top;fontStyle=1;fontSize=14;" value="CloudSav (File Hosting and Sharing Platform)" vertex="1">
+          <mxGeometry height="940" width="770" x="240" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Owner (registered user)" vertex="1">
+          <mxGeometry height="70" width="40" x="70" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="recip" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Share recipient" vertex="1">
+          <mxGeometry height="70" width="40" x="70" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Administrator" vertex="1">
+          <mxGeometry height="70" width="40" x="70" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="vt" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="VirusTotal" vertex="1">
+          <mxGeometry height="70" width="40" x="1130" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="gofile" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="GoFile" vertex="1">
+          <mxGeometry height="70" width="40" x="1130" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="catbox" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Catbox" vertex="1">
+          <mxGeometry height="70" width="40" x="1130" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="backup" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Backup storage" vertex="1">
+          <mxGeometry height="70" width="40" x="1130" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="register" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Register" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Log in" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="upload" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Upload file" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="list" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="View files, scan status and category" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="dl" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Download own file" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="del" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Delete file" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="share" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Create share link" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="revoke" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Revoke share link" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="mirror" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Request mirror copy" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="open" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Open share link" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="dls" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Download shared file" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Manage users and quotas" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="View audit log" vertex="1">
+          <mxGeometry height="46" width="210" x="280" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="scan" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Scan file for malware" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="vtl" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Check file with VirusTotal" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="cls" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Classify document" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="pw" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Enter share password" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="mir" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Upload copy to GoFile / Catbox" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="bk" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Run nightly backup" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="rs" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Restore from backup" vertex="1">
+          <mxGeometry height="46" width="210" x="650" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="register" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="login" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="upload" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="list" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="dl" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="del" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="share" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="revoke" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="owner" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="mirror" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="recip" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="open" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="recip" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="dls" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="admin" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="users" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="admin" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="audit" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="admin" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="rs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="upload" style="endArrow=open;endSize=8;dashed=1;html=1;rounded=0;strokeColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;" target="scan" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="upload" style="endArrow=open;endSize=8;dashed=1;html=1;rounded=0;strokeColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;" target="cls" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="scan" style="endArrow=open;endSize=8;dashed=1;html=1;rounded=0;strokeColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;" target="vtl" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="vt" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="vtl" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="pw" style="endArrow=open;endSize=8;dashed=1;html=1;rounded=0;strokeColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;" target="open" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="mirror" style="endArrow=open;endSize=8;dashed=1;html=1;rounded=0;strokeColor=#333333;fontSize=10;labelBackgroundColor=#ffffff;" target="mir" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="gofile" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="mir" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="catbox" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="mir" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="backup" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="bk" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="backup" style="endArrow=none;html=1;rounded=0;strokeColor=#333333;" target="rs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;align=left;" value="Use case diagram: CloudSav (File Hosting and Sharing Platform)" vertex="1">
+          <mxGeometry height="30" width="700" x="40" y="5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
